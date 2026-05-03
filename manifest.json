@@ -1,0 +1,20 @@
+{
+  "name": "כרמית BeautyClinic",
+  "short_name": "BeautyClinic",
+  "description": "קליניקה לקוסמטיקה מתקדמת בקריית חיים – טיפולי פנים, פתרון בעיות עור ותוכנית טיפול אישית.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6EFE6",
+  "theme_color": "#2B1E15",
+  "lang": "he",
+  "dir": "rtl",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
